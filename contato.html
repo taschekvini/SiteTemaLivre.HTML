@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato - Portal Gremista</title>
+  <meta name="description" content="Entre em contato com a equipe do Portal Gremista para dúvidas, sugestões de pautas, caravanas e informações sobre o Tricolor.">
+</head>
+<body>
+
+  <a href="#conteudo-principal">Pular para o conteúdo</a>
+
+  <header>
+    <h1>Portal Gremista</h1>
+  </header>
+
+  <nav aria-label="Navegação Principal">
+    <ul>
+      <li><a href="index.html">Início</a></li>
+      <li><a href="sobre.html">Sobre</a></li>
+      <li><a href="dados.html">Dados</a></li>
+      <li><a href="cadastro.html">Cadastro</a></li>
+      <li><a href="contato.html" aria-current="page">Contato</a></li>
+    </ul>
+  </nav>
+
+  <main id="conteudo-principal">
+
+    <section>
+      <h2>Fale Conosco</h2>
+      <p>Tem alguma dúvida, sugestão de matéria, fotos históricas ou quer informações sobre caravanas para a Arena? Entre em contato com a nossa equipe pelos canais abaixo ou preencha o formulário.</p>
+
+      <h3>Endereço e Contatos Oficiais</h3>
+      <address>
+        <p>
+          <strong>Sede da Torcida e Redação Portal Gremista</strong><br>
+          Rua Urussanga, nº 67 - Joinville<br>
+          Santa Catarina - SC, CEP 2467-670
+        </p>
+        <p>
+          E-mail: <a href="mailto:contato@portalgremista.com.br">contato@portalgremista.com.br</a><br>
+          Telefone: <a href="tel:+554732182000">(47) 3218-2000</a>
+        </p>
+      </address>
+
+      <p>
+        <a href="https://maps.google.com" target="_blank" rel="noreferrer noopener">Ver a localização da sede no Google Maps</a>
+      </p>
+
+      <h3>Horário de Atendimento</h3>
+      <dl>
+        <dt>Segunda a Sexta-feira</dt>
+        <dd>Das 09h00 às 18h00</dd>
+
+        <dt>Sábados e Dias de Jogos</dt>
+        <dd>Das 09h00 até 2 horas antes da partida</dd>
+
+        <dt>Domingos (sem jogos) e Feriados</dt>
+        <dd>Fechado (Atendimento apenas via formulário)</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Envie uma Mensagem</h2>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Mensagem Rápida</legend>
+
+          <p>
+            <label for="nome-contato">Seu Nome:</label><br>
+            <input type="text" id="nome-contato" name="nome" required autocomplete="name">
+          </p>
+
+          <p>
+            <label for="email-contato">Seu E-mail:</label><br>
+            <input type="email" id="email-contato" name="email" required autocomplete="email">
+          </p>
+
+          <p>
+            <label for="assunto-contato">Assunto:</label><br>
+            <select id="assunto-contato" name="assunto" required>
+              <option value="">-- Selecione o assunto --</option>
+              <option value="duvida">Dúvida sobre o portal</option>
+              <option value="sugestao">Sugestão de notícia ou pauta</option>
+              <option value="caravana">Caravanas e ingressos</option>
+              <option value="imprensa">Parceria ou Imprensa</option>
+              <option value="outro">Outro assunto</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="mensagem-texto">Sua Mensagem:</label><br>
+            <textarea id="mensagem-texto" name="mensagem" rows="5" required></textarea>
+          </p>
+
+          <p>
+            <button type="submit">Enviar Mensagem</button>
+          </p>
+        </fieldset>
+      </form>
+    </section>
+
+    <p><a href="#conteudo-principal">Voltar ao topo da página</a></p>
+
+  </main>
+
+  <footer>
+    <p>Desenvolvido por Vinicius Taschek | Turma: DSM3 | 2026</p>
+  </footer>
+
+</body>
+</html>
