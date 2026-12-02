@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro - Portal Gremista</title>
+  <meta name="description" content="Cadastre-se no fã-clube oficial do Portal Gremista e receba novidades exclusivas sobre o Imortal Tricolor.">
+</head>
+<body>
+  <a href="#conteudo-principal">Pular para o conteúdo</a>
+
+  <header>
+    <h1>Portal Gremista</h1>
+  </header>
+
+  <nav aria-label="Navegação Principal">
+    <ul>
+      <li><a href="index.html">Início</a></li>
+      <li><a href="sobre.html">Sobre</a></li>
+      <li><a href="dados.html">Dados</a></li>
+      <li><a href="cadastro.html" aria-current="page">Cadastro</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+  </nav>
+
+  <main id="conteudo-principal">
+    <section>
+      <h2>Cadastro no Fã-Clube Tricolor</h2>
+      <p>Preencha o formulário abaixo para fazer parte da nossa comunidade, participar de sorteios e receber notícias exclusivas do Grêmio.</p>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Dados Pessoais</legend>
+
+          <div>
+            <label for="nome">Nome Completo:</label><br>
+            <input type="text" id="nome" name="nome" required placeholder="Digite seu nome completo">
+          </div>
+          <br>
+
+          <div>
+            <label for="email">E-mail:</label><br>
+            <input type="email" id="email" name="email" required placeholder="seuemail@exemplo.com">
+          </div>
+          <br>
+
+          <div>
+            <label for="telefone">Telefone / WhatsApp:</label><br>
+            <input type="tel" id="telefone" name="telefone" placeholder="(51) 99999-9999">
+          </div>
+          <br>
+
+          <div>
+            <label for="nascimento">Data de Nascimento:</label><br>
+            <input type="date" id="nascimento" name="nascimento" required>
+          </div>
+          <br>
+
+          <div>
+            <label for="estado">Estado (UF):</label><br>
+            <select id="estado" name="estado" required>
+              <option value="">Selecione seu estado...</option>
+              <option value="RS">Rio Grande do Sul</option>
+              <option value="SC">Santa Catarina</option>
+              <option value="PR">Paraná</option>
+              <option value="SP">São Paulo</option>
+              <option value="RJ">Rio de Janeiro</option>
+              <option value="OUTRO">Outro Estado / Exterior</option>
+            </select>
+          </div>
+        </fieldset>
+        <br>
+
+        <fieldset>
+          <legend>Perfil de Torcedor</legend>
+
+          <p>Você já é Sócio Torcedor oficial do Grêmio?</p>
+          <div>
+            <input type="radio" id="socio-sim" name="socio" value="sim" required>
+            <label for="socio-sim">Sim, já sou sócio</label>
+          </div>
+          <div>
+            <input type="radio" id="socio-nao" name="socio" value="nao">
+            <label for="socio-nao">Ainda não sou sócio</label>
+          </div>
+          <br>
+
+          <div>
+            <label for="idolo">Qual é o seu maior ídolo da história do Grêmio?</label><br>
+            <input type="text" id="idolo" name="idolo" placeholder="Ex: Renato Portaluppi, Geromel, Eurico Lara...">
+          </div>
+          <br>
+
+          <div>
+            <input type="checkbox" id="newsletter" name="newsletter" value="aceito" checked>
+            <label for="newsletter">Desejo receber notícias e alertas de jogos por e-mail.</label>
+          </div>
+
+          <div>
+            <input type="checkbox" id="termos" name="termos" required>
+            <label for="termos">Li e concordo com os termos de uso da comunidade Portal Gremista.</label>
+          </div>
+        </fieldset>
+        <br>
+
+        <div>
+          <button type="submit">Concluir Cadastro</button>
+          <button type="reset">Limpar Formulário</button>
+        </div>
+      </form>
+    </section>
+
+    <p><a href="#conteudo-principal">Voltar ao topo da página</a></p>
+  </main>
+
+  <footer>
+    <p>Desenvolvido por Vinicius Taschek | Turma: DSM3 | 2026</p>
+  </footer>
+</body>
+</html>
